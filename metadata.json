@@ -1,0 +1,7 @@
+{
+  "name": "EduBot AI: Student Learning Assistant",
+  "description": "An AI-powered learning application for students providing syllabus-based notes, dynamic quizzes, and instant doubt-solving. Features include multimodal input (text and images), personalized feedback, and a clean, responsive interface with light/dark modes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
